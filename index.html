@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -16,8 +15,8 @@
 <meta property="og:image" content="https://kyushu-startup.github.io/kyushu-accelerator-2027-oita/OGP.jpg">
 <meta property="og:image:secure_url" content="https://kyushu-startup.github.io/kyushu-accelerator-2027-oita/OGP.jpg">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1733">
+<meta property="og:image:height" content="908">
 
 <!-- Twitter Card設定 -->
 <meta name="twitter:card" content="summary_large_image">
@@ -78,7 +77,7 @@ img{
   top:50%;left:50%;transform:translate(-50%,-50%);
   filter:blur(40px);
 }
-.hero-inner{position:relative;z-index:2;text-align:center;max-width:1000px;}
+.hero-inner{position:relative;z-index:2;text-align:center;max-width:1000px;width:100%;}
 .main-title{
   font-family:'Noto Serif JP',serif;
   font-size:clamp(3rem,9vw,7rem);
@@ -118,7 +117,7 @@ img{
 
 .section{max-width:1100px;margin:0 auto;padding:5rem 1.5rem;}
 .section-title{text-align:center;font-family:'Noto Serif JP',serif;font-size:clamp(2rem,5vw,3.5rem);margin-bottom:1rem;color:var(--gold);}
-.section-sub{text-align:center;color:rgba(255,255,255,.7);margin-bottom:3rem;line-height:1.8;}
+.section-sub{text-align:center;color:rgba(255,255,255,.75);margin-bottom:3rem;line-height:1.9;}
 
 /* プログラムカード */
 .two-days{
@@ -181,47 +180,254 @@ img{
 
 .concept-box{max-width:850px;margin:0 auto;background:rgba(255,255,255,.04);border:1px solid rgba(245,200,66,.18);border-radius:20px;padding:3rem;line-height:2.2;text-align:center;font-size:1.05rem;color:rgba(255,255,255,.82);}
 
-/* 共催テキストボックス（ロゴ追加前でも崩れない仕様） */
-.org-group{
-  background:rgba(255,255,255,.04);
-  border:1px solid rgba(245,200,66,.22);
-  border-radius:24px;
-  padding:3rem 2rem;
+/* これまでの開催レポート */
+.report-lead-title{
   text-align:center;
-  margin-top:2rem;
+  font-family:'Noto Serif JP',serif;
+  font-size:clamp(1.2rem,2.6vw,1.65rem);
+  font-weight:700;
+  color:#fff;
+  margin-bottom:1rem;
+}
+.report-lead-text{
+  max-width:820px;
+  margin:0 auto 3rem;
+  text-align:center;
+  color:rgba(255,255,255,.8);
+  line-height:1.95;
+  font-size:.98rem;
+}
+.report-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1.8rem;
+  margin-bottom:3rem;
+}
+.report-card{
+  background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.025));
+  border:1px solid rgba(245,200,66,.24);
+  border-radius:20px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  backdrop-filter:blur(10px);
+}
+.report-img-link{
+  display:block;
+  overflow:hidden;
+}
+.report-img-link img{
+  width:100%;
+  aspect-ratio:16 / 10;
+  object-fit:cover;
+  transition:transform .4s ease;
+}
+.report-img-link:hover img{
+  transform:scale(1.04);
+}
+.report-body{
+  padding:1.8rem;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+.report-meta{
+  display:inline-block;
+  color:var(--gold);
+  font-size:.82rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  margin-bottom:.5rem;
+}
+.report-body h3{
+  font-family:'Noto Serif JP',serif;
+  font-size:1.35rem;
+  color:#fff;
+  margin-bottom:.6rem;
+}
+.report-venue{
+  font-size:.85rem;
+  color:rgba(255,255,255,.62);
+  margin-bottom:1.1rem;
+}
+.report-body p{
+  font-size:.92rem;
+  line-height:1.85;
+  color:rgba(255,255,255,.8);
+  margin-bottom:.9rem;
+}
+.report-link{
+  margin-top:auto;
+  padding-top:.6rem;
+}
+.report-link a{
+  display:inline-block;
+  color:var(--gold);
+  text-decoration:none;
+  font-weight:700;
+  font-size:.9rem;
+  border:1px solid rgba(245,200,66,.5);
+  background:rgba(245,200,66,.08);
+  padding:.55em 1.25em;
+  border-radius:999px;
+  transition:.3s;
+}
+.report-link a:hover{
+  background:rgba(245,200,66,.18);
+  border-color:var(--gold);
+}
+
+/* アンケートサマリー（計58件） */
+.survey-box{
+  background:linear-gradient(180deg,rgba(245,200,66,.08),rgba(255,255,255,.03));
+  border:1px solid rgba(245,200,66,.3);
+  border-radius:20px;
+  padding:2.8rem 2rem;
+  text-align:center;
+}
+.survey-box h3{
+  font-family:'Noto Serif JP',serif;
+  font-size:clamp(1.3rem,2.8vw,1.7rem);
+  color:var(--gold);
+  margin-bottom:.6rem;
+}
+.survey-sub{
+  font-size:.92rem;
+  color:rgba(255,255,255,.78);
+  margin-bottom:2rem;
+}
+.survey-stats{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:1rem;
+  margin-bottom:1.2rem;
+}
+.stat-item{
+  background:rgba(5,7,13,.55);
+  border:1px solid rgba(245,200,66,.22);
+  border-radius:14px;
+  padding:1.3rem .8rem;
+}
+.stat-num{
+  font-family:'Cinzel',serif;
+  font-size:clamp(1.8rem,3vw,2.4rem);
+  font-weight:700;
+  color:var(--gold);
+  line-height:1.1;
+  margin-bottom:.45rem;
+}
+.stat-num span{
+  font-size:.55em;
+  margin-left:.1em;
+}
+.stat-label{
+  font-size:.82rem;
+  color:rgba(255,255,255,.85);
+  line-height:1.45;
+}
+.survey-note{
+  font-size:.8rem;
+  color:rgba(255,255,255,.55);
+  margin-bottom:1.6rem;
+}
+.survey-closing{
+  max-width:740px;
+  margin:0 auto;
+  font-size:.98rem;
+  line-height:1.95;
+  color:#fff;
+  font-weight:400;
+}
+
+/* 主催ロゴセクション */
+.organizers{
+  display:flex;
+  flex-direction:column;
+  gap:2.5rem;
+  margin-top:2.5rem;
+}
+.org-group{
+  background:#ffffff;
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:24px;
+  padding:3.5rem 2.5rem;
+  text-align:center;
+  box-shadow:0 20px 60px rgba(0,0,0,0.6);
 }
 .org-label{
   font-family:'Noto Serif JP',serif;
   font-weight:900;
-  color:var(--gold);
-  font-size:1.25rem;
-  margin-bottom:1.5rem;
+  color:var(--gold-dark);
+  font-size:1.3rem;
+  margin-bottom:2.5rem;
   letter-spacing:.35em;
-}
-.org-names{
   display:flex;
+  align-items:center;
   justify-content:center;
-  gap:2.5rem;
+  gap:1.5rem;
+}
+.org-label::before, .org-label::after{
+  content:'';
+  display:block;
+  width:50px;
+  height:2px;
+  background:linear-gradient(to right,transparent,var(--gold-dark));
+}
+.org-label::after{
+  background:linear-gradient(to left,transparent,var(--gold-dark));
+}
+.logo-row{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:5rem;
   flex-wrap:wrap;
-  font-size:1.15rem;
-  font-weight:700;
-  color:#fff;
+}
+.logo-link{
+  display:block;
+  text-decoration:none;
+  transition:transform .3s cubic-bezier(.25,.8,.25,1);
+}
+.logo-link:hover{
+  transform:scale(1.06);
+}
+.logo-row img{
+  max-height:110px;
+  max-width:300px;
+  width:auto;
+  height:auto;
+  object-fit:contain;
 }
 
 footer{text-align:center;padding:5rem 1rem 4rem;font-size:.8rem;color:rgba(255,255,255,.3);letter-spacing:.05em;}
 
 @media (max-width:900px){
   .pitch-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .survey-stats{grid-template-columns:repeat(3,minmax(0,1fr));}
 }
 @media (max-width:768px){
   body{background-attachment:scroll;background-position:center top;background-size:100% auto;background-repeat:no-repeat;background-color:#05070d;}
-  .hero{min-height:auto;padding:4rem 1rem 3rem;}
+  .hero{min-height:100svh;padding:2.5rem 1rem 2rem;}
+  .main-title{font-size:clamp(2.1rem,8.4vw,2.9rem);line-height:1.15;margin-bottom:.7rem;white-space:nowrap;}
+  .subcopy{font-size:.85rem;letter-spacing:.04em;margin-bottom:1.2rem;}
+  .cta-top{margin:1.2rem 0 1.4rem;}
+  .cta-btn{font-size:.98rem;padding:.95em 2.2em;}
+  .year{font-size:clamp(2.4rem,9.5vw,3.4rem);margin-bottom:.7rem;}
+  .catch{font-size:clamp(1.45rem,5.8vw,2rem);line-height:1.35;margin-bottom:1.2rem;}
+  .lead{font-size:.88rem;line-height:1.75;margin:0 auto;}
   .section{padding:4rem 1rem;}
-  .cta-btn{font-size:1rem;padding:1em 2em;}
-  .info-grid,.two-days,.pitch-grid{grid-template-columns:1fr;}
+  .info-grid,.two-days,.pitch-grid,.report-grid{grid-template-columns:1fr;}
   .pitch-card{min-height:160px;padding:1.8rem 1.2rem;}
   .concept-box{padding:2rem 1.2rem;font-size:1rem;line-height:2;}
-  .org-names{flex-direction:column;gap:1rem;}
+  .report-body{padding:1.4rem 1.2rem;}
+  .survey-box{padding:2rem 1.2rem;}
+  .survey-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;}
+  .stat-item:last-child{grid-column:span 2;}
+  .org-group{padding:2.5rem 1.5rem;border-radius:20px;}
+  .org-label{margin-bottom:2rem;font-size:1.15rem;}
+  .org-label::before, .org-label::after{width:28px;}
+  .logo-row{gap:2.5rem;}
+  .logo-row img{max-height:85px;max-width:220px;}
 }
 </style>
 </head>
@@ -334,7 +540,7 @@ footer{text-align:center;padding:5rem 1rem 4rem;font-size:.8rem;color:rgba(255,2
     </div>
 
     <div class="info-card">
-      <div class="info-label">CO-HOST</div>
+      <div class="info-label">HOST</div>
       <div class="info-value">
         株式会社SUNAO製薬（宮崎）<br>
         株式会社ASO（大分）
@@ -378,6 +584,88 @@ footer{text-align:center;padding:5rem 1rem 4rem;font-size:.8rem;color:rgba(255,2
   </div>
 </section>
 
+<section class="section">
+  <h2 class="section-title">これまでの開催レポート</h2>
+  <div class="report-lead-title">宮崎から鹿児島へ。そして、別府へ。</div>
+  <p class="report-lead-text">
+    2026年、宮崎から始まった九州アクセラレーター。九州各地で挑戦する起業家や事業者、支援者が集まり、事業ピッチや対話を通じて、地域や業種を越えた交流が生まれてきました。<br>
+    これまでの開催では、登壇者の事業への共感に加え、商品開発や事業連携、人脈紹介など、具体的な共創のアイデアが寄せられています。
+  </p>
+
+  <div class="report-grid">
+    <!-- 宮崎開催レポート -->
+    <article class="report-card">
+      <a href="https://kyushu-startup.github.io/kyushu-accelerator-2026/" class="report-img-link" target="_blank" rel="noopener noreferrer">
+        <img src="miyazaki.png" alt="九州アクセラレーター2026 宮崎">
+      </a>
+      <div class="report-body">
+        <div class="report-meta">2026年6月20日（土）開催</div>
+        <h3>九州アクセラレーター2026 宮崎</h3>
+        <div class="report-venue">会場：MOC（みやざきイノベーション共創拠点）</div>
+        <p>九州アクセラレーターの初回開催。ヘルスケア、食、不動産、事業承継など、多様な分野で地域課題の解決や新たな事業に挑戦する10組が登壇しました。</p>
+        <p>参加者アンケート（33件）では、61％が「地域課題にリアリティを感じた」「想いに共感した」「社会的意義を感じた」と回答。また、30件を超える回答で具体的な連携アイデアや協業の可能性が寄せられました。</p>
+        <p>参加者からは、対面だからこそ伝わる登壇者の熱量や、多様な事業を知ることができた点を評価する声が寄せられ、継続開催への期待も聞かれました。</p>
+        <div class="report-link">
+          <a href="https://kyushu-startup.github.io/kyushu-accelerator-2026/" target="_blank" rel="noopener noreferrer">宮崎開催のイベントページ →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 鹿児島開催レポート -->
+    <article class="report-card">
+      <a href="https://kyushu-startup.github.io/kyushu-accelerator-2026-kagoshima/?utm_source=chatgpt.com" class="report-img-link" target="_blank" rel="noopener noreferrer">
+        <img src="kagoshima.png" alt="九州アクセラレーター2026 鹿児島">
+      </a>
+      <div class="report-body">
+        <div class="report-meta">2026年9月12日（土）ピッチイベント開催</div>
+        <h3>九州アクセラレーター2026 鹿児島</h3>
+        <div class="report-venue">第2回開催（鹿児島）</div>
+        <p>宮崎に続く第2回の開催。地域課題の解決や新たなサービスの創出に取り組む起業家・事業者が登壇し、事業ピッチを通じて地域や業種を越えた交流が行われました。</p>
+        <p>参加者アンケート（25件）では、68％が「地域課題にリアリティを感じた」「社会的意義を感じた」と回答し、64％が「想いに共感した」と回答しました。</p>
+        <p>商品開発や資金調達への協力、事業者同士の紹介、地域資源を活用した探究学習、他地域へのサービス展開など、具体的な共創や協業に向けたアイデアも数多く寄せられました。</p>
+        <div class="report-link">
+          <a href="https://kyushu-startup.github.io/kyushu-accelerator-2026-kagoshima/?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">鹿児島開催のイベントページ →</a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- アンケート結果ハイライト -->
+  <div class="survey-box">
+    <h3>これまでの開催を通じて</h3>
+    <p class="survey-sub">宮崎・鹿児島の参加者アンケート（計58件）では、以下の結果が得られました。</p>
+
+    <div class="survey-stats">
+      <div class="stat-item">
+        <div class="stat-num">64<span>％</span></div>
+        <div class="stat-label">地域課題に<br>リアリティを感じた</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">64<span>％</span></div>
+        <div class="stat-label">社会的意義を<br>感じた</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">62<span>％</span></div>
+        <div class="stat-label">想いに<br>共感した</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">55<span>％</span></div>
+        <div class="stat-label">応援したく<br>なった</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">50<span>％</span></div>
+        <div class="stat-label">発想が<br>面白かった</div>
+      </div>
+    </div>
+
+    <div class="survey-note">※2会場の参加者アンケートを合算（複数回答）。</div>
+    <p class="survey-closing">
+      事業を知るだけでなく、挑戦する人を応援し、次の連携や共創につなげていく。<br>
+      宮崎、鹿児島に続き、2027年は別府で新たな出会いの場をつくります。
+    </p>
+  </div>
+</section>
+
 <section class="section" style="text-align:center;padding-top:1rem;">
   <a href="https://forms.gle/kmDhqa9rHoVtmqWT9" class="cta-btn" target="_blank" rel="noopener noreferrer">
     今すぐ申し込む →
@@ -385,12 +673,18 @@ footer{text-align:center;padding:5rem 1rem 4rem;font-size:.8rem;color:rgba(255,2
 </section>
 
 <section class="section">
-  <h2 class="section-title">共催</h2>
-  <div class="org-group">
-    <div class="org-label">CO-HOST</div>
-    <div class="org-names">
-      <div>株式会社SUNAO製薬（宮崎）</div>
-      <div>株式会社ASO（大分）</div>
+  <h2 class="section-title">主催</h2>
+  <div class="organizers">
+    <div class="org-group">
+      <div class="org-label">HOST</div>
+      <div class="logo-row">
+        <a href="https://sunao-seiyaku.com" class="logo-link" target="_blank" rel="noopener noreferrer">
+          <img src="logo-sunao.png" alt="株式会社SUNAO製薬">
+        </a>
+        <a href="https://www.alliance-share.com" class="logo-link" target="_blank" rel="noopener noreferrer">
+          <img src="logo-aso.png" alt="株式会社ASO">
+        </a>
+      </div>
     </div>
   </div>
 </section>
